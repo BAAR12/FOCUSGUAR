@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "49876061301",
+    "project_id": "focusguard-9b741",
+    "storage_bucket": "focusguard-9b741.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49876061301:android:3136e632ceef6c07dfbc3c",
+        "android_client_info": {
+          "package_name": "com.example.focusguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBujHPPO-ZPR58Ofi_Vz9ZMADsFzfAJjbk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

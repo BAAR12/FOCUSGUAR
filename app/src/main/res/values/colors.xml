@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your blue theme colors -->
+    <color name="blue_primary">#0D47A1</color>
+    <color name="blue_dark">#002171</color>
+    <color name="blue_light">#5472D3</color>
+
+    <!-- Splash screen color (same as primary) -->
+    <color name="splash_background_blue">#0D47A1</color>
+
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#BDBDBD</color>
+</resources>
+
